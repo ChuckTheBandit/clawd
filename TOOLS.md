@@ -28,7 +28,18 @@ Things like:
 ```
 
 ### Brave Search API
-- Key: BSAgxArBMgO30ylU1PO_m7cLGIJ01Aq
+- Key: BSAgxArBMgO30ylU1PO_m7cLGIJ01Aq (set in systemd service, persists across sessions)
+- **Usage:** `web_search` tool for finding businesses, contact info, emails
+- **Rate limit:** ~1 request/second on free tier
+- **Common queries:**
+  - `"Business Name Memphis TN email contact"`
+  - `"Business Name Memphis TN phone address"`
+  - `"type of business memphis tn without website"`
+
+### Web Fetch
+- **Usage:** `web_fetch` tool for extracting content from URLs
+- **Extract mode:** `markdown` (default) or `text`
+- **Common use:** Fetch website content to check for booking/e-commerce, extract emails
 
 ### OpenCode CLI
 - Location: `/home/brock/.opencode/bin/opencode`
