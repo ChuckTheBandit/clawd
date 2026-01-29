@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+@layer base {
+  * {
+    @apply border-[#2A2A2A];
+  }
+  html,
+  body {
+    @apply m-0 p-0 bg-[#0A0A0A] text-[#F4F4F5] antialiased;
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+@layer utilities {
+  .scrollbar-thin {
+    scrollbar-width: thin;
+    scrollbar-color: #3A3A3A transparent;
+  }
+  .scrollbar-thin::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  .scrollbar-thin::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  .scrollbar-thin::-webkit-scrollbar-thumb {
+    background-color: #3A3A3A;
+    border-radius: 3px;
+  }
+
+  .nav-item {
+    @apply flex items-center gap-2 px-3 py-2 rounded-md text-sm text-[#8B8B8B] hover:text-[#F4F4F5] hover:bg-[#121212] transition-colors;
+  }
+  .nav-item.active {
+    @apply bg-[#121212] text-[#F4F4F5];
+  }
+  .card {
+    @apply bg-[#121212] border border-[#2A2A2A] rounded-lg;
+  }
+  .card-hover {
+    @apply bg-[#121212] border border-[#2A2A2A] rounded-lg hover:border-[#3A3A3A] hover:bg-[#1A1A1A] transition-colors cursor-pointer;
+  }
+  .btn-primary {
+    @apply bg-[#10B981] text-white px-4 py-2 rounded-md text-sm font-medium hover:bg-[#059669] transition-colors;
+  }
+  .btn-ghost {
+    @apply text-[#8B8B8B] hover:text-[#F4F4F5] hover:bg-[#121212] px-3 py-2 rounded-md text-sm transition-colors;
+  }
+  .badge {
+    @apply inline-flex items-center px-2 py-0.5 rounded-full text-xs font-medium;
+  }
+  .badge-success {
+    @apply bg-green-900/30 text-green-400;
+  }
+  .badge-warning {
+    @apply bg-yellow-900/30 text-yellow-400;
+  }
+  .badge-error {
+    @apply bg-red-900/30 text-red-400;
+  }
+  .badge-info {
+    @apply bg-blue-900/30 text-blue-400;
+  }
+  .input {
+    @apply bg-[#0A0A0A] border border-[#2A2A2A] rounded-md px-3 py-2 text-sm focus:outline-none focus:border-[#3A3A3A] focus:ring-1 focus:ring-[#3A3A3A];
+  }
+}
